@@ -1,0 +1,914 @@
+/* ========================================
+   CONFIGURAÇÕES GERAIS
+======================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #ededee;
+  color: #292a2d;
+  font: 14px/1.5 Arial, sans-serif;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button,
+.button {
+  cursor: pointer;
+}
+
+button,
+.button {
+  border: 1px solid #d2d3d5;
+  border-radius: 7px;
+  background: white;
+  padding: 9px 13px;
+  color: #303236;
+}
+
+button:hover,
+.button:hover {
+  background: #f1f1f2;
+}
+
+.primary {
+  background: #d10b24;
+  color: white;
+  border-color: #d10b24;
+}
+
+.primary:hover {
+  background: #a7081b;
+}
+
+/* ========================================
+   CABEÇALHO
+======================================== */
+
+.toolbar {
+  background: white;
+  padding: 15px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  border-bottom: 1px solid #d7d2dd;
+}
+
+.toolbar h1 {
+  margin: 0;
+  font-size: 23px;
+  line-height: 1.2;
+}
+
+.eyebrow,
+.preview-heading {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+  color: #675a72;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* ========================================
+   ÁREA DE TRABALHO
+======================================== */
+
+.workspace {
+  display: grid;
+  grid-template-columns: 340px minmax(0, 1fr);
+  align-items: start;
+  min-height: calc(100vh - 70px);
+}
+
+/* ========================================
+   PAINEL LATERAL
+======================================== */
+
+.panel {
+  background: white;
+  border-right: 1px solid #d7d2dd;
+  padding: 17px;
+}
+
+.panel details,
+.panel section {
+  border-bottom: 1px solid #e5e1e9;
+  margin-bottom: 16px;
+  padding-bottom: 16px;
+}
+
+.panel summary,
+.panel h2 {
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.panel summary {
+  cursor: pointer;
+}
+
+.panel-body {
+  padding-top: 12px;
+}
+
+.panel label {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  margin: 0 0 11px;
+}
+
+.panel input:not([type=color]),
+.panel textarea,
+.panel select {
+  display: block;
+  width: 100%;
+  margin-top: 4px;
+  border: 1px solid #cfc9d5;
+  border-radius: 6px;
+  padding: 8px;
+  background: white;
+  color: #24212b;
+  font-weight: 400;
+}
+
+.panel textarea {
+  resize: vertical;
+  min-height: 68px;
+}
+
+/* ========================================
+   CORES
+======================================== */
+
+.colors {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.colors input {
+  display: block;
+  width: 100%;
+  height: 34px;
+  border: 1px solid #ccc;
+  background: white;
+  margin-top: 4px;
+}
+
+/* ========================================
+   BOTÕES E PÁGINAS
+======================================== */
+
+.section-heading,
+.page-actions,
+.preview-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.small {
+  padding: 5px 8px;
+  font-size: 12px;
+}
+
+.page-list {
+  display: grid;
+  gap: 5px;
+  margin-top: 10px;
+}
+
+.page-list button {
+  text-align: left;
+  width: 100%;
+}
+
+.page-list .active {
+  background: #fff0f2;
+  border-color: #d10b24;
+  font-weight: 700;
+}
+
+.page-actions {
+  margin: 10px 0 16px;
+  flex-wrap: wrap;
+}
+
+.edit-item {
+  border: 1px solid #dedee0;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 10px;
+  background: #fafafa;
+}
+
+.edit-item h3 {
+  font-size: 13px;
+  margin: 0 0 8px;
+}
+
+.hint {
+  font-size: 12px;
+  color: #706777;
+}
+
+.item-heading {
+  margin-top: 18px;
+}
+
+/* ========================================
+   PRÉ-VISUALIZAÇÃO
+======================================== */
+
+.preview {
+  padding: 22px;
+  min-width: 0;
+}
+
+.preview-heading {
+  margin: 0 0 12px;
+}
+
+.preview-help {
+  color: #555;
+  font-size: 13px;
+  margin: 0 0 16px;
+}
+
+#paper-wrap {
+  margin: 0 auto;
+}
+
+#paper-stack {
+  width: 210mm;
+  transform-origin: top left;
+}
+
+#paper-stack .sheet {
+  margin: 0 0 18px;
+  box-shadow: 0 3px 14px #20112d25;
+}
+
+/* ========================================
+   AVISOS
+======================================== */
+
+#overflow-warning,
+#notice:not(:empty) {
+  background: #fff1c8;
+  color: #634700;
+  padding: 9px 15px;
+  border-radius: 6px;
+}
+
+#notice {
+  position: fixed;
+  bottom: 12px;
+  right: 12px;
+  margin: 0;
+  z-index: 20;
+}
+
+#print-pages {
+  display: none;
+}
+
+/* ========================================
+   PÁGINAS DA NEWSLETTER
+======================================== */
+
+@page {
+  size: A4;
+  margin: 0;
+}
+
+.sheet,
+.sheet * {
+  box-sizing: border-box;
+}
+
+.sheet {
+  --primary: #d10b24;
+  --accent: #d9dadd;
+  --secondary: #383a3d;
+
+  position: relative;
+  display: flex;
+  flex-direction: column;
+
+  width: 210mm;
+  height: 297mm;
+
+  overflow: hidden;
+
+  background: #fafafa;
+  color: #141414;
+
+  font: 16px/1.36 Arial, sans-serif;
+
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact;
+}
+
+.sheet h1,
+.sheet h2,
+.sheet h3,
+.sheet p,
+.sheet figure {
+  margin: 0;
+}
+
+.sheet h1,
+.sheet h2,
+.sheet h3 {
+  line-height: 1.12;
+}
+
+.sheet img {
+  display: block;
+  max-width: 100%;
+}
+
+.sheet-main {
+  flex: 1;
+  min-height: 0;
+}
+
+/* ========================================
+   RODAPÉ
+======================================== */
+
+.sheet-footer {
+  background: var(--primary);
+  color: white;
+  text-align: center;
+  padding: 14px;
+  font-size: 15px;
+}
+
+.sheet-footer::before,
+.sheet-footer::after {
+  content: "";
+  display: inline-block;
+  vertical-align: middle;
+  width: 27%;
+  height: 1px;
+  background: #ffffff55;
+  margin: 0 7%;
+}
+
+/* ========================================
+   TÍTULOS DAS SECÇÕES
+======================================== */
+
+.section-band {
+  background: var(--accent);
+  border-left: 12px solid var(--primary);
+  padding: 25px 32px;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.page-content {
+  padding: 22px 32px 28px;
+}
+
+/* ========================================
+   CAPA
+======================================== */
+
+.cover-top {
+  display: grid;
+  grid-template-columns: 64% 36%;
+  min-height: 160px;
+}
+
+.cover-title {
+  padding: 20px 30px;
+  align-self: center;
+}
+
+.cover-title h1 {
+  font-size: 54px;
+  letter-spacing: -2px;
+}
+
+.cover-title p {
+  margin-top: 8px;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.cover-title img {
+  width: 120px;
+  height: 38px;
+  object-fit: contain;
+  object-position: left;
+  margin-bottom: 8px;
+}
+
+.issue {
+  background: var(--primary);
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-end;
+
+  gap: 8px;
+  padding: 20px 32px;
+
+  font-size: 23px;
+}
+
+.issue small {
+  font-size: 15px;
+}
+
+.cover-hero {
+  position: relative;
+  margin: 0 0 0 30px;
+}
+
+.cover-hero::before {
+  content: "";
+
+  position: absolute;
+
+  width: 28%;
+  height: 60%;
+
+  background: var(--secondary);
+
+  top: -16px;
+  left: -20px;
+}
+
+.cover-hero img {
+  position: relative;
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.cover-bottom {
+  display: grid;
+  grid-template-columns: 64% 36%;
+
+  flex: 1;
+  min-height: 0;
+}
+
+.cover-lead {
+  padding: 24px 20px 20px 30px;
+}
+
+.cover-lead h2 {
+  font-size: 26px;
+  margin-bottom: 15px;
+}
+
+.cover-lead p,
+.story p {
+  white-space: pre-line;
+}
+
+.cover-tiles {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.cover-tiles img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+}
+
+.cover-tiles figcaption,
+.photo-caption {
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+.cover-index {
+  background: var(--primary);
+  color: white;
+  padding: 25px 25px 16px 30px;
+}
+
+.index-entry {
+  display: grid;
+  gap: 4px;
+  margin-bottom: 18px;
+  font-size: 17px;
+  line-height: 1.2;
+}
+
+.index-entry b {
+  font-size: 23px;
+  font-weight: 400;
+}
+
+/* ========================================
+   IDENTIDADE DA EMPRESA
+======================================== */
+
+.brand-mark {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  color: var(--primary);
+
+  font-weight: 800;
+  font-size: 20px;
+
+  margin-bottom: 14px;
+}
+
+.brand-mark img {
+  width: 150px;
+  height: 52px;
+  object-fit: contain;
+  object-position: left;
+}
+
+/* ========================================
+   AGENDA E NOTÍCIAS
+======================================== */
+
+.story {
+  display: flow-root;
+  padding: 18px 0 22px;
+  border-top: 1px solid #c8c3ce;
+}
+
+.story h3 {
+  font-size: 24px;
+  margin-bottom: 9px;
+}
+
+.story figure {
+  float: right;
+  width: 25%;
+  margin: 2px 0 12px 20px;
+}
+
+.story figure img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+}
+
+.article-lead {
+  display: grid;
+  grid-template-columns: 1.15fr .85fr;
+  gap: 22px;
+  align-items: start;
+}
+
+.article-lead img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+.article-lead h2 {
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.article-stories {
+  margin-top: 24px;
+}
+
+/* ========================================
+   INDICADORES
+======================================== */
+
+.metric-panel {
+  background: var(--primary);
+  color: white;
+  padding: 32px;
+  margin-top: 22px;
+}
+
+.metric-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.metric-card {
+  background: var(--accent);
+  color: #191919;
+  padding: 20px 10px;
+  text-align: center;
+  border-radius: 12px;
+}
+
+.metric-card:nth-child(2) {
+  background: var(--secondary);
+  color: white;
+}
+
+.metric-card strong {
+  display: block;
+  font-size: 44px;
+  line-height: 1.15;
+}
+
+.metric-card b {
+  display: block;
+  margin-bottom: 7px;
+}
+
+.metric-panel img {
+  width: 100%;
+  height: 235px;
+  object-fit: cover;
+  margin-top: 20px;
+}
+
+/* ========================================
+   GALERIA
+======================================== */
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.gallery-intro {
+  margin-bottom: 20px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+/* ========================================
+   EDIÇÃO DIRETA DOS TEXTOS
+======================================== */
+
+.editable-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  cursor: text;
+}
+
+#paper-stack .editable-text:hover {
+  outline: 1px dashed #d10b24;
+}
+
+#paper-stack .editable-text:focus {
+  outline: 2px solid #d10b24;
+  background: #ffffff22;
+}
+
+.editable-text:empty::before {
+  content: attr(data-placeholder);
+  opacity: .6;
+}
+
+/* ========================================
+   FOTOGRAFIAS EDITÁVEIS
+======================================== */
+
+.photo-frame {
+  position: relative;
+
+  --photo-scale: 1;
+  --photo-base-height: 160px;
+}
+
+.sheet .photo-frame img {
+  display: block;
+  width: 100%;
+
+  height: calc(
+    var(--photo-base-height) * var(--photo-scale)
+  );
+
+  object-fit: var(--photo-fit, cover);
+
+  margin: 0;
+  background: #e5e5e5;
+}
+
+.cover-hero .photo-frame {
+  --photo-base-height: 300px;
+}
+
+.cover-tiles .photo-frame,
+.story .photo-frame {
+  --photo-base-height: 120px;
+}
+
+.article-lead .photo-frame {
+  --photo-base-height: 240px;
+}
+
+.metric-panel .photo-frame {
+  --photo-base-height: 235px;
+  margin-top: 20px;
+}
+
+.gallery-grid .photo-frame {
+  --photo-base-height: 190px;
+}
+
+/* ========================================
+   CONTROLOS DAS IMAGENS
+======================================== */
+
+.photo-tools {
+  position: absolute;
+
+  top: 5px;
+  right: 5px;
+
+  display: flex;
+  gap: 3px;
+
+  padding: 3px;
+
+  background: #292a2de0;
+  border-radius: 6px;
+
+  z-index: 3;
+}
+
+.photo-tools button,
+.photo-resize,
+.photo-placeholder button {
+  padding: 4px 7px;
+
+  font-size: 12px;
+  line-height: 1.3;
+
+  border: 0;
+
+  background: white;
+  color: #292a2d;
+
+  border-radius: 4px;
+}
+
+.photo-tools button:hover,
+.photo-placeholder button:hover {
+  background: #ffe1e5;
+}
+
+.photo-resize {
+  position: absolute;
+
+  bottom: 4px;
+  right: 4px;
+
+  z-index: 3;
+
+  cursor: nwse-resize;
+  touch-action: none;
+
+  font-size: 17px;
+}
+
+/* ========================================
+   ESPAÇO PARA ADICIONAR IMAGEM
+======================================== */
+
+.photo-empty {
+  height: calc(
+    var(--photo-base-height) * var(--photo-scale)
+  );
+
+  min-height: 60px;
+
+  border: 2px dashed #999;
+  background: #eee;
+  color: #333;
+}
+
+.photo-placeholder {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+
+  gap: 5px;
+  height: 100%;
+}
+
+#paper-stack .drop-active {
+  outline: 3px dashed #d10b24;
+  outline-offset: -3px;
+}
+
+/* ========================================
+   HTML EXPORTADO
+======================================== */
+
+.newsletter-export {
+  background: #e8e8e8;
+}
+
+.newsletter-export .sheet {
+  margin: 16px auto;
+}
+
+/* ========================================
+   RESPONSIVIDADE
+======================================== */
+
+@media (max-width: 850px) {
+
+  .toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+
+  .panel {
+    border-right: 0;
+  }
+
+  .preview {
+    padding: 12px;
+  }
+
+}
+
+/* ========================================
+   IMPRESSÃO E PDF
+======================================== */
+
+@media print {
+
+  html,
+  body {
+    display: block !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: white !important;
+  }
+
+  .toolbar,
+  .workspace,
+  #notice {
+    display: none !important;
+  }
+
+  #print-pages {
+    display: block !important;
+  }
+
+  #print-pages .sheet,
+  .newsletter-export .sheet {
+    margin: 0 !important;
+    box-shadow: none !important;
+  }
+
+  .sheet {
+    break-after: page;
+  }
+
+  .sheet:last-child {
+    break-after: auto;
+  }
+
+  .photo-tools,
+  .photo-resize,
+  .photo-placeholder {
+    display: none !important;
+  }
+
+}
